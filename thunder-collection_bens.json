@@ -1,0 +1,66 @@
+{
+  "clientName": "Thunder Client",
+  "collectionName": "Gestão de Bens",
+  "collectionId": "b1c2d3e4-f5a6-7890-bcde-f12345678901",
+  "dateExported": "2026-12-01T16:43:00.000Z",
+  "version": "1.2",
+  "folders": [
+    {
+      "_id": "f5555555-5555-5555-5555-555555555555",
+      "name": "Bens",
+      "containerId": "",
+      "created": "2026-12-01T16:43:00.000Z",
+      "sortNum": 10000
+    }
+  ],
+  "requests": [
+    {
+      "_id": "r5000000-0000-0000-0000-000000000000",
+      "colId": "b1c2d3e4-f5a6-7890-bcde-f12345678901",
+      "containerId": "f5555555-5555-5555-5555-555555555555",
+      "name": "Rota Inicial",
+      "url": "http://localhost:3000/",
+      "method": "GET",
+      "sortNum": 5000,
+      "created": "2026-12-01T16:43:00.000Z",
+      "modified": "2026-12-01T16:43:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "r5000001-0000-0000-0000-000000000001",
+      "colId": "b1c2d3e4-f5a6-7890-bcde-f12345678901",
+      "containerId": "f5555555-5555-5555-5555-555555555555",
+      "name": "Cadastrar Bem",
+      "url": "http://localhost:3000/bens",
+      "method": "POST",
+      "sortNum": 10000,
+      "created": "2026-12-01T16:43:00.000Z",
+      "modified": "2026-12-01T16:43:00.000Z",
+      "headers": [],
+      "params": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"item\": \"Micro-ondas 30L Inox\",\n  \"local\": \"Cozinha\",\n  \"data\": \"2026-12-01\",\n  \"valor\": 750,\n  \"patrimonio\": \"PT456\"\n}",
+        "form": []
+      },
+      "tests": []
+    },
+    {
+      "_id": "r5000002-0000-0000-0000-000000000002",
+      "colId": "b1c2d3e4-f5a6-7890-bcde-f12345678901",
+      "containerId": "f5555555-5555-5555-5555-555555555555",
+      "name": "Listar Bens",
+      "url": "http://localhost:3000/bens",
+      "method": "GET",
+      "sortNum": 20000,
+      "created": "2026-12-01T16:43:00.000Z",
+      "modified": "2026-12-01T16:43:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    }
+  ],
+  "ref": "gestao-bens-v2"
+}

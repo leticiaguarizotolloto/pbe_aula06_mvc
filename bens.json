@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "item": "Ármario de duas portas",
+        "local": "Cozinha",
+        "data": "2026-09-17",
+        "valor": 600,
+        "patrimonio": "PT123"
+    },
+    {
+        "id": 2,
+        "item": "Geladeira de duas portas e tela touch screen",
+        "local": "Cozinha",
+        "data": "2026-09-17",
+        "valor": 1300,
+        "patrimonio": "PT111"
+    },
+    {
+        "id": 1,
+        "item": "Fogão de 6 bocas forno turbo",
+        "local": "Cozinha",
+        "data": "2026-09-17",
+        "valor": 1200,
+        "patrimonio": "PT000"
+    }
+]
